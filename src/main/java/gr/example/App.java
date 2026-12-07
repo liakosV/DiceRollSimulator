@@ -30,9 +30,16 @@ public class App
                     5) Show the minimum and maximum sum.
                     6) Show the percentage of doubles.
                     
+                    Or press 0 to exit.
+                    
                     Select one option:""");
 
             int input = scanner.nextInt();
+
+            if (input == 0) {
+                System.out.println("Thank you for using the application. \nGoodbye!");
+                break;
+            }
 
             switch (input) {
                 case 1:
@@ -84,10 +91,6 @@ public class App
                 default:
                     System.out.println("Wrong input please insert again.");
             }
-
-
-
-
         }
 
     }
