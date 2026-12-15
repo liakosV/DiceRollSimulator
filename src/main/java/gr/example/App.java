@@ -9,6 +9,7 @@ public class App
         Scanner scanner = new Scanner(System.in);
         int sameValueCounter = 0;
         int sumEqualsSevenCounter = 0;
+        int totalSum = 0;
         double avgSum = 0;
         int maxSum = 0;
         int minSum = 12;
@@ -60,7 +61,8 @@ public class App
                             sumEqualsSevenCounter++;
                         }
 
-                        avgSum = (avgSum + dice1 + dice2) / 3;
+                        totalSum += dice1 + dice2;
+                        avgSum = (double) totalSum / rollerCounter;
 
                         if (dice1 + dice2 > maxSum) {
                             maxSum = dice1 + dice2;
